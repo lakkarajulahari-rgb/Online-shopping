@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ShopEase</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+
+        body {
+            background: #f2f2f2;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .banner {
+            height: 300px;
+            background: url("https://images.unsplash.com/photo-1441986300917-64674bd600d8") center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px;
+        }
+
+        .banner h1 {
+            font-size: 45px;
+        }
+
+        button {
+            background: #ff5722;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 25px;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 220px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .card img {
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            margin: 10px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h2>ShopEase</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Offers</a>
+            <a href="#">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <section class="banner">
+
+        <h1>Online Shopping</h1>
+        <p>Shop your favourite products</p>
+
+        <button>Shop Now</button>
+
+    </section>
+
+
+    <h2>Featured Products</h2>
+
+
+    <div class="products">
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+            <h3>Smart Watch</h3>
+            <p>₹3000</p>
+            <button>Buy Now</button>
+        </div>
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+            <h3>Mobile Phone</h3>
+            <p>₹15000</p>
+            <button>Buy Now</button>
+        </div>
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+            <h3>Shoes</h3>
+            <p>₹2500</p>
+            <button>Buy Now</button>
+        </div>
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e">
+            <h3>Headphones</h3>
+            <p>₹2000</p>
+            <button>Buy Now</button>
+        </div>
+
+
+    </div>
+
+
+    <footer>
+        © 2026 ShopEase | Online Store
+    </footer>
+
+
+</body>
+
+</html>
